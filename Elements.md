@@ -1,4 +1,3 @@
-## Elements
 All elements can have following attributes:
 
 | Attribute     | Type          | Description   |
@@ -49,3 +48,11 @@ Simple element to display images in the layout.
 ##### Block
 ##### Grid
 ##### Stack
+
+| Attribute       | Type          | Description   |
+| --------------- | ------------- | ------------- |
+| innerborder     | percent       | Space between stack border and stacked elements |
+| relativescaling | string        | _mainaxis_ limits influence of relative scaling only to the main axis of the stack, _bothaxes_ let it impact both dimensions |
+| alignment       | string        | _fill_, _center_, _head_ or _tail_ are available |
+| padding         | percent       | Usage of available space as padding between stacked elements |
+| separator       | percent       | Usage of available space as visible separator between stacked elements |
