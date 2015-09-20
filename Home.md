@@ -1,9 +1,84 @@
 Welcome to the eyeGUI wiki!
 
 ## First steps
-Coming soon.
+One need the compiled library and the header file with the interface for usage. Besides of this, [GLEW](http://glew.sourceforge.net/) is necessary as implementation of the called OpenGL functions inside the library. In all examples is [GLFW3](http://www.glfw.org/) used for window handling.
+```C++
+#include <GL/glew.h>
+#include <GLFW/glfw3.h>
+#include <iostream>
+#include "eyeGUI.h"
 
-## Further Contents
+// Callback to receive information from eyeGUI
+void printCallback(std::string message)
+{
+	std::cout << message << std::endl;
+}
+
+// Main function
+int main()
+{
+	// Window and OpenGL initialization
+	glfwInit();
+	GLFWwindow* window = glfwCreateWindow(1280, 720, "HelloEyeGUI", NULL, NULL);
+	glfwMakeContextCurrent(window);
+	glewInit();
+
+	// Set callbacks
+	eyegui::setErrorCallback(&printCallback);
+	eyegui::setWarningCallback(&printCallback);
+
+	// Create GUI
+	eyegui::GUI* pGUI = eyegui::createGUI(1280, 720);
+
+	// Add simple layout from harddisk
+	eyegui::Layout* pLayout = eyegui::addLayout(pGUI, "HelloLayout.xeyegui");
+
+	// Prepare delta time calculation
+	float lastTime, deltaTime;
+	lastTime = (float)glfwGetTime();
+
+	// Main loop
+	while (!glfwWindowShouldClose(window))
+	{
+		// Calculate delta time per frame
+		float currentTime = (float)glfwGetTime();
+		deltaTime = currentTime - lastTime;
+		lastTime = currentTime;
+
+		// Clearing of buffers
+		glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+
+		// Get current mouse cursor position and give it to eyeGUI
+		double x, y;
+		glfwGetCursorPos(window, &x, &y);
+		eyegui::setMouseCursor(pGUI, (int)x, (int)y);
+
+		// Render GUI
+		eyegui::renderGUI(pGUI, deltaTime);
+
+		// Swap front and back buffers and poll events
+		glfwSwapBuffers(window);
+		glfwPollEvents();
+	}
+
+	// Delete GUI object
+	eyegui::terminateGUI(pGUI);
+
+	// Termination of program
+	glfwTerminate();
+	return 0;
+}
+```
+The example layout is listed below.
+```XML
+<?xml version="1.0"?>
+<layout>
+	<circlebutton></circlebutton>
+</layout>
+```
+The program should compile if linked correctly and display a circular, window filling button with a red cross as icon.
+
+## Further Reading
 1. [[Layouts|Layouts]]
 2. Manipulation
 3. Configuration
