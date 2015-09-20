@@ -1,6 +1,3 @@
-Welcome to the eyeGUI wiki!
-
-## First steps
 One need the compiled library and the header file with the interface for usage. Besides of this, [GLEW](http://glew.sourceforge.net/) is necessary as implementation of the called OpenGL functions inside the library. In all examples is [GLFW3](http://www.glfw.org/) used for window handling.
 ```C++
 #include <GL/glew.h>
