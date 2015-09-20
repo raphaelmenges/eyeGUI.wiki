@@ -19,7 +19,7 @@ int main()
 {
 	// Window and OpenGL initialization
 	glfwInit();
-	GLFWwindow* window = glfwCreateWindow(1280, 720, "HelloEyeGUI", NULL, NULL);
+	GLFWwindow* window = glfwCreateWindow(1280, 720, "eyeGUI", NULL, NULL);
 	glfwMakeContextCurrent(window);
 	glewInit();
 
@@ -69,7 +69,7 @@ int main()
 	return 0;
 }
 ```
-The example layout is listed below.
+The example layout in "HelloLayout.xeyegui" listed below.
 ```XML
 <?xml version="1.0"?>
 <layout>
