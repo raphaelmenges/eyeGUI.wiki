@@ -1,12 +1,12 @@
 ## Definition
-Configuration settings are saved in ".ceyegui" files with a simple syntax as shown in the example below.
+Configuration properties are saved in ".ceyegui" files with a simple syntax as shown in the example below.
 ```
 animation-duration = 0.2
 sensor-penetration-increase-duration = 3.0
 ```
-Following settings are available:
+Following properties are available:
 
-| Name                                  | Type         |
+| Property                              | Type         |
 | ------------------------------------- | ------------ |
 | animation-duration                    | float        |
 | sensor-penetration-increase-duration  | float        |
