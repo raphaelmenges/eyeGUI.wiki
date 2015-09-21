@@ -14,7 +14,7 @@ The outer xml element must be "layout" and there must be exactly one inner eleme
 
 More about stylesheets in [[Styling|Styling]].
 
-## Loading
+## Usage
 Adding a layout to a existing GUI is done by calling the `addLayout` function of the interface with the pointer to the GUI and the relative path to the xml file with the layout:
 ```C++
 eyegui::Layout* pLayout = eyegui::addLayout(pGUI, "HelloLayout.xeyegui");
