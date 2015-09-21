@@ -83,3 +83,4 @@ The program should compile if linked correctly and display a circular, window fi
 4. Manipulation
 5. Configuration
 6. Styling
+7. Bricks
