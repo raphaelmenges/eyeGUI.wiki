@@ -88,7 +88,7 @@ Interactive element which is penetrated when the mouse or the gaze is upon it.
 
 Example:
 ```XML
-<sensor id="scroll-up"></sensor>
+<sensor id="scroll_up"></sensor>
 ```
 
 #### CircleButton
