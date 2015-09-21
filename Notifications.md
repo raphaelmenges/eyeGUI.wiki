@@ -17,7 +17,7 @@ public:
 The interface expects a pointer to the layout, the id of the sensor and a weak pointer to a instance of your listener implementation.
 
 ```C++
-auto scrollListener = shared_ptr<ScrollListener>(new ScrollListener);
+auto scrollListener = std::shared_ptr<ScrollListener>(new ScrollListener);
 eyegui::registerSensorListener(pLayout, "scroll_up", scrollListener);
 ```
 
@@ -40,6 +40,6 @@ public:
 The interface expects a pointer to the layout, the id of the button and a weak pointer to a instance of your listener implementation.
 
 ```C++
-auto modeListener= shared_ptr<ModeListener>(new ModeListener);
+auto modeListener = std::shared_ptr<ModeListener>(new ModeListener);
 eyegui::registerButtonListener(pLayout, "mode", modeListener);
 ```
