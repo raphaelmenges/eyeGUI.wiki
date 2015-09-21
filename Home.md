@@ -79,6 +79,7 @@ The program should compile if linked correctly and display a circular, window fi
 ## Further Reading
 1. [[Layouts|Layouts]]
 2. [[Elements|Elements]]
-3. Manipulation
-4. Configuration
-5. Styling
+3. Notifications
+4. Manipulation
+5. Configuration
+6. Styling
