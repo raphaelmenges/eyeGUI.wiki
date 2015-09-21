@@ -79,8 +79,8 @@ The program should compile if linked correctly and display a circular, window fi
 ## Further Reading
 1. [[Layouts|Layouts]]
 2. [[Elements|Elements]]
-3. Notifications
-4. Manipulation
-5. Configuration
-6. Styling
-7. Bricks
+3. [[Notifications|Notifications]]
+4. [[Manipulation|Manipulation]]
+5. [[Configuration|Configuration]]
+6. [[Styling|Styling]]
+7. [[Bricks|Bricks]]
