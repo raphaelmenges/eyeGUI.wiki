@@ -36,12 +36,21 @@ Example:
 ```
 
 #### Grid
-Structure to place multiple elements inside a frame. Cells are defined by rows and columns sized using relative scales in percent of available space. Each row can have free count of columns.
+Structure to place multiple elements inside a frame. Cells are defined by rows and columns sized using relative scales in percent of available space. Each row can have free count of columns. Size attributes per row and columns are mandatory and must sum to 100% for each row's columns and for the rows itself.
 
 Example:
 ```XML
 <grid>
-...
+  <row size="40%">
+    <column size="100%">
+      <block style="red"></block>
+    </column>
+  </row>
+  <row size="60%">
+    <column size="100%">
+      <block style="blue"></block>
+    </column>
+  </row>
 </grid>
 ```
 
