@@ -1,4 +1,4 @@
-One need the compiled library and the header file with the interface for usage. Besides of this, [GLEW](http://glew.sourceforge.net/) is necessary as implementation of the called OpenGL functions inside the library. In all examples is [GLFW3](http://www.glfw.org/) used for window handling.
+One need the compiled library and the header file with the interface for usage. Besides of this, [GLEW](http://glew.sourceforge.net/) and [GLFW3](http://www.glfw.org/) are used in the example below to load the OpenGL functions and to create a window.
 ```C++
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
