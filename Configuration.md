@@ -6,9 +6,18 @@ sensor-penetration-increase-duration = 3.0
 ```
 Following settings are available:
 
-| Name          | Type          | Description   |
-| ------------- | ------------- | ------------- |
-| animation-duration    | string        | Relative path to used stylesheet |
-| animation-duration    | string        | Relative path to used stylesheet |
+| Name                                  | Type         |
+| ------------------------------------- | ------------ |
+| animation-duration                    | float        |
+| sensor-penetration-increase-duration  | float        |
+| sensor-penetration-decrease-duration  | float        |
+| button-threshold-increase-duration    | float        |
+| button-threshold-decrease-duration    | float        |
+| button-pressing-duration              | float        |
+| sensor-interaction-penetration-amount | float        |
 
 ## Usage
+There is an interface function to load a configuration file by relative path.
+```C++
+void loadConfig(GUI* pGUI, std::string filepath);
+```
