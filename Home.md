@@ -74,6 +74,7 @@ The example layout in "HelloLayout.xeyegui" listed below.
 </layout>
 ```
 The program should compile if linked correctly and display a circular, window filling button with a red cross as icon.
+[[HelloLayout.png|align=left]]
 
 ## Further Reading
 1. [[Layouts|Layouts]]
