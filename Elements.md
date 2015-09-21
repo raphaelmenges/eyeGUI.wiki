@@ -7,10 +7,15 @@ All elements can have following attributes:
 | relativescale | percent       | Relative scaling of element |
 | border        | percent       | Space between this element and border of provided space |
 
-##### Blank
+#### Blank
 Placeholder element which is created when a grid cell is undefined or could be used by one if it should be replaced by another element or brick at runtime.
 
-##### Picture
+Example:
+```XML
+<blank id="placeholder"></blank>
+```
+
+#### Picture
 Simple element to display images in the layout.
 
 | Attribute     | Type          | Description   |
@@ -18,36 +23,29 @@ Simple element to display images in the layout.
 | src           | string        | Relative path to displayed image (png or svg) like "Images/Lena.png" |
 | alignment     | string        | _Original_ or _stretched_.  |
 
-##### Sensor
+Example:
+```XML
+<picture id="portrait" alignment="stretched" src="Images/Lena.png"></picture>
+```
+#### Block
+Block of solid color. Using background color from chosen style, please take a look at [[Styling|Styling]] for more details. With default styling, a block is invisible.
 
-| Attribute     | Type          | Description   |
-| ------------- | ------------- | ------------- |
-| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
+Example:
+```XML
+<block style="blocky"></block>
+```
 
-##### CircleButton
+#### Grid
+Structure to place multiple elements inside a frame. Cells are defined by rows and columns sized using relative scales in percent of available space. Each row can have free count of columns.
 
-| Attribute     | Type          | Description   |
-| ------------- | ------------- | ------------- |
-| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
+Example:
+```XML
+<grid>
+...
+</grid>
+```
 
-##### BoxButton
-
-| Attribute     | Type          | Description   |
-| ------------- | ------------- | ------------- |
-| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
-
-##### DropButton
-
-| Attribute     | Type          | Description   |
-| ------------- | ------------- | ------------- |
-| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| space         | percent       | Usage of available space of inner element in frame |
-
-##### Block
-##### Grid
-##### Stack
+#### Stack
 
 | Attribute       | Type          | Description   |
 | --------------- | ------------- | ------------- |
@@ -56,3 +54,33 @@ Simple element to display images in the layout.
 | alignment       | string        | _fill_, _center_, _head_ or _tail_ are available |
 | padding         | percent       | Usage of available space as padding between stacked elements |
 | separator       | percent       | Usage of available space as visible separator between stacked elements |
+
+## Interactive Elements
+
+#### Sensor
+Interactive element 
+
+| Attribute     | Type          | Description   |
+| ------------- | ------------- | ------------- |
+| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
+
+#### CircleButton
+
+| Attribute     | Type          | Description   |
+| ------------- | ------------- | ------------- |
+| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
+| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
+
+#### BoxButton
+
+| Attribute     | Type          | Description   |
+| ------------- | ------------- | ------------- |
+| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
+| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
+
+#### DropButton
+
+| Attribute     | Type          | Description   |
+| ------------- | ------------- | ------------- |
+| icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
+| space         | percent       | Usage of available space of inner element in frame |
