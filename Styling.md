@@ -18,13 +18,14 @@ Colors must be given in RGBA hexa code with a "0x" as prefix. Each style has to 
 
 Following properties are possible to define:
 
-| Property                              | Type         |
-| ------------------------------------- | ------------ |
-| background-color                      | Hex RGBA     |
-| highlight-color                       | Hex RGBA     |
-| separator-color                       | Hex RGBA     |
-| selection-color                       | Hex RGBA     |
-| icon-color                            | Hex RGBA     |
+| Property         | Type         | Description                            |
+| ---------------- | ------------ | -------------------------------------- |
+| color            | Hex RGBA     | Foreground color, like color of button |
+| background-color | Hex RGBA     | Background color, like color of box    |
+| highlight-color  | Hex RGBA     | Color used for highlighting            |
+| separator-color  | Hex RGBA     | Color used for separators              |
+| selection-color  | Hex RGBA     | Color used for selections              |
+| icon-color       | Hex RGBA     | Color multiplied with icon graphics    |
 
 ## Usage
 The defined stylesheet can be loaded for a layout by giving the relative path the attribute "stylesheet" of layout xml element as shown in the following and described in [[Layouts|Layouts]]:
