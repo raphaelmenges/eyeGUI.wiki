@@ -9,7 +9,7 @@ SettingsBackButton=Zurück
 ## Usage
 The path to the localization file is an optional parameter of the initial GUI creation function of the interface.
 ```C++
-GUI* eyegui::createGUI(
+eyegui::GUI* eyegui::createGUI(
     int width,
     int height,
     std::string fontFilepath = "",
