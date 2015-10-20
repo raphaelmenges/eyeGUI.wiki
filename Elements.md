@@ -38,7 +38,7 @@ Example:
 ```
 
 #### TextBlock
-Block to display text. Content can be directly defined in an attribute or a key is used, that links to a localization entry in the used localization file. Take a look at [[Localization|Localization]].
+Block to display text. Content can be directly defined in an attribute or a key is used, that maps to a localization entry in the used localization file. Take a look at [[Localization|Localization]].
 
 | Attribute         | Type          | Description   |
 | ----------------- | ------------- | ------------- |
