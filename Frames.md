@@ -10,4 +10,4 @@ unsigned int eyegui::addFloatingFrameWithBrick(
     bool visible = true,
     bool fade = false);
 ```
-It returns an integer as handle to manipulate or remove the floating frame with other functions of the interface.
+It returns an integer as handle to manipulate, like moving and scaling, or remove the floating frame with other functions of the interface.
