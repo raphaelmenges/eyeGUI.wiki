@@ -23,7 +23,7 @@ Simple element to display images in the layout.
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | src           | string        | Relative path to displayed image (png or svg) like "Images/Lena.png" |
-| alignment     | string        | _Original_ or _stretched_.  |
+| alignment     | string        | _Original_ or _stretched_  |
 
 Example:
 ```XML
@@ -35,6 +35,23 @@ Block of solid color. Using background color from chosen style, please take a lo
 Example:
 ```XML
 <block style="blocky"></block>
+```
+
+#### TextBlock
+Block to display text. Content can be directly defined in an attribute or a key is used, that links to a localization entry in the used localization file. Take a look at [[Localization|Localization]].
+
+| Attribute         | Type          | Description   |
+| ----------------- | ------------- | ------------- |
+| innerborder       | percent       | Space between text block border and the text |
+| fontsize          | string        | _Medium_, _tall_ and _small_ are available |
+| alignment         | string        | _Left_, _right_, _center_ or _justify_ |
+| verticalalignment | string        | _Top_, _center_ or _bottom_ |
+| content           | string        | UTF-8 string as fallback content when key does not help |
+| key               | string        | Key searched in localization file to replace fallback content with its entry |
+
+Example:
+```XML
+<textblock alignment="center" verticalalignment="center" fontsize="small" content="Lorem ipsum"></textblock>
 ```
 
 #### Grid
