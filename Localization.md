@@ -2,8 +2,8 @@
 Localization is saved in a ".leyegui" file with UTF-8 encoding. Keys are used to map elements to entries.
 
 ```
-SettingsHeader = Einstellungen
-SettingsBackButton = Zurück
+SettingsHeader=Einstellungen
+SettingsBackButton=Zurück
 ```
 
 ## Usage
