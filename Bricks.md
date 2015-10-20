@@ -9,5 +9,5 @@ There must be exactly one element. Available elements are listed on the page [[E
 ## Usage
 Just call the interface function below with a pointer to the layout containing the element to be replaced and its id. `doFading` specifies, whether the replaced element fades out or disappears instantly. Last parameter of the call is the relative filepath to the ".beyegui" file including the file itself.
 ```C++
-void replaceElementWithBrick(Layout* pLayout, std::string id, bool doFading, std::string filepath);
+void eyegui::replaceElementWithBrick(Layout* pLayout, std::string id, bool doFading, std::string filepath);
 ```
