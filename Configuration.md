@@ -19,5 +19,5 @@ Following properties are available:
 ## Usage
 There is an interface function to load a configuration file by relative path.
 ```C++
-void loadConfig(GUI* pGUI, std::string filepath);
+void eyegui::loadConfig(GUI* pGUI, std::string filepath);
 ```
