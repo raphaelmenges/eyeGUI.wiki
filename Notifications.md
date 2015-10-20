@@ -1,4 +1,4 @@
-Notifications are sent by [interactive elements](https://github.com/raphaelmenges/eyeGUI/wiki/Elements#interactive-elements) to registered listeners.
+Notifications are sent by [[Interactive Elements|Elements#interactive-elements]] to registered listeners.
 
 ## Sensor listener
 To create a listener, one has to implement the abstract class given in the interface called `SensorListener`.
