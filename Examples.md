@@ -1,4 +1,4 @@
-Here you can find some examples of how to define layouts and stylesheets. More examples may follow, not all use cases are covered here. All examples can be found in one archive [here](https://raw.githubusercontent.com/wiki/raphaelmenges/eyeGUI/Examples.zip).
+Here you can find some examples of how to define layouts and stylesheets. More examples may follow, not all use cases are covered here. All examples can be [downloaded](https://raw.githubusercontent.com/wiki/raphaelmenges/eyeGUI/Examples.zip) as archive.
 
 ## Simple Picture
 Just a single picture in the layout.
