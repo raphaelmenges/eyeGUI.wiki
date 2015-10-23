@@ -15,6 +15,8 @@ Following properties are available:
 | button-threshold-decrease-duration    | float        |
 | button-pressing-duration              | float        |
 | sensor-interaction-penetration-amount | float        |
+| dimming-increase-duration             | float        |
+| dimming-decrease-duration             | float        |
 
 ## Usage
 There is an interface function to load a configuration file by relative path.
