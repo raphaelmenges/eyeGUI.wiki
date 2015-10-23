@@ -26,6 +26,7 @@ Following properties are possible to define:
 | separator-color  | Hex RGBA     | Color used for separators               |
 | selection-color  | Hex RGBA     | Color used for selections               |
 | icon-color       | Hex RGBA     | Color multiplied with icon graphics     |
+| font-color       | Hex RGBA     | Color used for font rendering           |
 | dim-color        | Hex RGBA     | Color multiplied with if dimming active |
 
 ## Usage
