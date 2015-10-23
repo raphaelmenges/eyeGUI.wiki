@@ -6,6 +6,7 @@ Elements are defined inside xml files like ".xeyegui" for [[Layouts|Layouts]] or
 | style         | string        | Name of style used for this element and its children  |
 | relativescale | percent       | Relative scaling of element |
 | border        | percent       | Space between this element and border of provided space |
+| dimming       | bool          |  _true_ if element should dim or _false_ if not |
 
 Additional attributes are listed for each element below. Another way to create elements is to call a replacement by id function of the interface. Those calls are straightforward and are not described here in more detail.
 
@@ -23,7 +24,7 @@ Simple element to display images in the layout.
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | src           | string        | Relative path to displayed image (png or svg) like "Images/Lena.png" |
-| alignment     | string        | _Original_ or _stretched_  |
+| alignment     | string        | _original_ or _stretched_  |
 
 Example:
 ```XML
@@ -43,9 +44,9 @@ Block to display text. Content can be directly defined in an attribute or a key 
 | Attribute         | Type          | Description   |
 | ----------------- | ------------- | ------------- |
 | innerborder       | percent       | Space between text block border and the text |
-| fontsize          | string        | _Medium_, _tall_ and _small_ are available |
-| alignment         | string        | _Left_, _right_, _center_ or _justify_ |
-| verticalalignment | string        | _Top_, _center_ or _bottom_ |
+| fontsize          | string        | _medium_, _tall_ and _small_ are available |
+| alignment         | string        | _left_, _right_, _center_ or _justify_ |
+| verticalalignment | string        | _top_, _center_ or _bottom_ |
 | content           | string        | UTF-8 string as fallback content when key does not help |
 | key               | string        | Key searched in localization file to replace fallback content with its entry |
 
@@ -114,7 +115,7 @@ Button in shape of a circle.
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
+| switch        | bool          | _true_ if button should be a switch or _false_ if button should go up by itself |
 
 Example:
 ```XML
@@ -127,7 +128,7 @@ Button in shape of a box.
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| switch        | bool          | _True_ if button should be a switch or _false_ if button should go up by itself |
+| switch        | bool          | _true_ if button should be a switch or _false_ if button should go up by itself |
 
 Example:
 ```XML
