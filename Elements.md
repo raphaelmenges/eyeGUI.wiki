@@ -141,7 +141,7 @@ Box button which summons drop down menu when pressed. Drop down menu is defined 
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | icon          | string        | Relative path to displayed icon (png or svg) like "Icons/Arrow.svg" |
-| space         | percent       | Usage of available space of inner element in frame |
+| space         | percent       | Usage of available space for inner element in frame |
 
 Example:
 ```XML
