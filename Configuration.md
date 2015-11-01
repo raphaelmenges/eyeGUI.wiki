@@ -17,6 +17,9 @@ Following properties are available:
 | sensor-interaction-penetration-amount | float        |
 | dimming-increase-duration             | float        |
 | dimming-decrease-duration             | float        |
+| maximal-adaptive-scale-increase       | float        |
+| adaptive-scale-increase-duration      | float        |
+| adaptive-scale-decrease-duration      | float        |
 
 ## Usage
 There is an interface function to load a configuration file by relative path.
