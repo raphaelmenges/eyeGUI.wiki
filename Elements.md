@@ -7,7 +7,7 @@ Elements are defined inside xml files like ".xeyegui" for [[Layouts|Layouts]] or
 | relativescale   | percent       | Relative scaling of element |
 | border          | percent       | Space between this element and border of provided space |
 | dimming         | bool          |  _true_ if element should dim or _false_ if not |
-| adaptivescaling | bool          |  _true_ if element should use adatpive scaling or _false_ if not |
+| adaptivescaling | bool          |  _true_ if element should use adaptive scaling or _false_ if not |
 
 Additional attributes are listed for each element below. Another way to create elements is to call a replacement by id function of the interface. Those calls are straightforward and are not described here in more detail.
 
