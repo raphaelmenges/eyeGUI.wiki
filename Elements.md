@@ -58,6 +58,10 @@ Example:
 #### Grid
 Structure to place multiple elements inside a frame. Cells are defined by rows and columns sized using relative scales in percent of available space. Each row can have free count of columns. Size attributes per row and columns are mandatory and must sum to 100% for each row's columns and for the rows itself.
 
+| Attribute       | Type          | Description   |
+| --------------- | ------------- | ------------- |
+| innerborder     | percent       | Space between grid border and inner elements |
+
 Example:
 ```XML
 <grid>
