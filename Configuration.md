@@ -20,6 +20,12 @@ Following properties are available:
 | maximal-adaptive-scale-increase       | float        |
 | adaptive-scale-increase-duration      | float        |
 | adaptive-scale-decrease-duration      | float        |
+| gaze-visualization-color              | Hex RGBA     |
+| gaze-visualization-fade-duration      | float        |
+| gaze-visualization-focus-duration     | float        |
+| gaze-visualization-reject-threshold   | float        |
+| gaze-visualization-min-size           | float        |
+| gaze-visualization-max-size           | float        |
 
 ## Usage
 There is an interface function to load a configuration file by relative path.
