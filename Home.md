@@ -45,13 +45,18 @@ int main()
 		// Clearing of buffers
 		glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
 
-		// Get current mouse cursor position and give it to eyeGUI
+		// Get current mouse cursor position and give it to eyeGUI as gaze
 		double x, y;
 		glfwGetCursorPos(window, &x, &y);
-		eyegui::setMouseCursor(pGUI, (int)x, (int)y);
+		eyegui::Input input;
+		input.gazeX = x;
+		input.gazeY = y;
 
 		// Render GUI
-		eyegui::renderGUI(pGUI, deltaTime);
+		eyegui::Input usedInput = eyegui::updateGUI(pGUI, deltaTime, input);
+		eyegui::drawGUI(pGUI);
+
+		// "usedInput" could have been used for stuff behind the GUI or so		
 
 		// Swap front and back buffers and poll events
 		glfwSwapBuffers(window);
