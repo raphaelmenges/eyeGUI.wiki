@@ -3,6 +3,7 @@ Configuration properties are saved in ".ceyegui" files with a simple syntax as s
 ```
 animation-duration = 0.2
 sensor-penetration-increase-duration = 3.0
+gaze-visualization-color = 0xFF0000FF
 ```
 Following properties are available:
 
