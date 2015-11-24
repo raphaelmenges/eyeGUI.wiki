@@ -36,4 +36,4 @@ The defined stylesheet can be loaded for a layout by giving the relative path th
 	<circlebutton style="button"></circlebutton>
 </layout>
 ```
-A element uses the style of its parent element. If now style is chosen, the style called "default" is used. This style is always created and uses fallback values, if not overriden in the stylesheet.
+A element uses the style of its parent element. If no style is chosen, the style called "default" is used. This style is always created and uses fallback values, if not overriden in the stylesheet.
