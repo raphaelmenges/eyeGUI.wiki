@@ -14,7 +14,7 @@ public:
 };
 ```
 
-The interface expects a pointer to the layout, the id of the sensor and a weak pointer to a instance of your listener implementation.
+The interface expects a pointer to the layout, the id of the sensor and a weak pointer to an instance of your listener implementation.
 
 ```C++
 auto scrollListener = std::shared_ptr<ScrollListener>(new ScrollListener);
@@ -37,7 +37,7 @@ public:
 };
 ```
 
-The interface expects a pointer to the layout, the id of the button and a weak pointer to a instance of your listener implementation.
+The interface expects a pointer to the layout, the id of the button and a weak pointer to an instance of your listener implementation.
 
 ```C++
 auto modeListener = std::shared_ptr<ModeListener>(new ModeListener);
