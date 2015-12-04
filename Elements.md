@@ -34,6 +34,10 @@ Example:
 #### Block
 Block of solid color. Using background color from chosen style, please take a look at [[Styling|Styling]] for more details. With default styling, a block is invisible.
 
+| Attribute     | Type          | Description   |
+| ------------- | ------------- | ------------- |
+| consumeinput  | bool          | _true_ if block should consume input or _false_ if not |
+
 Example:
 ```XML
 <block style="blocky"></block>
@@ -44,6 +48,7 @@ Block to display text. Content can be directly defined in an attribute or a key 
 
 | Attribute         | Type          | Description   |
 | ----------------- | ------------- | ------------- |
+| consumeinput      | bool          | _true_ if block should consume input or _false_ if not |
 | innerborder       | percent       | Space between text block border and the text |
 | fontsize          | string        | _medium_, _tall_ and _small_ are available |
 | alignment         | string        | _left_, _right_, _center_ or _justify_ |
@@ -61,8 +66,10 @@ Structure to place multiple elements inside a frame. Cells are defined by rows a
 
 | Attribute       | Type          | Description   |
 | --------------- | ------------- | ------------- |
+| consumeinput    | bool          | _true_ if grid background should consume input or _false_ if not |
 | innerborder     | percent       | Space between grid border and inner elements |
 | showbackground  | bool          | _true_ if background should be rendered or _false_ if not |
+
 
 Example:
 ```XML
@@ -85,6 +92,7 @@ Structure to stack free number of elements in one row. Orientation of stack is d
 
 | Attribute       | Type          | Description   |
 | --------------- | ------------- | ------------- |
+| consumeinput    | bool          | _true_ if stack background should consume input or _false_ if not |
 | innerborder     | percent       | Space between stack border and stacked elements |
 | showbackground  | bool          | _true_ if background should be rendered or _false_ if not |
 | relativescaling | string        | _mainaxis_ limits influence of relative scaling only to the main axis of the stack, _bothaxes_ let it impact both dimensions |
