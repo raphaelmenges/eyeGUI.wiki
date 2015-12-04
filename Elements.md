@@ -6,8 +6,8 @@ Elements are defined inside xml files like ".xeyegui" for [[Layouts|Layouts]] or
 | style           | string        | Name of style used for this element and its children  |
 | relativescale   | percent       | Relative scaling of element |
 | border          | percent       | Space between this element and border of provided space |
-| dimming         | bool          |  _true_ if element should dim or _false_ if not |
-| adaptivescaling | bool          |  _true_ if element should use adaptive scaling or _false_ if not |
+| dimming         | bool          | _true_ if element should dim or _false_ if not |
+| adaptivescaling | bool          | _true_ if element should use adaptive scaling or _false_ if not |
 
 Additional attributes are listed for each element below. Another way to create elements is to call a replacement by id function of the interface. Those calls are straightforward and are not described here in more detail.
 
@@ -62,6 +62,7 @@ Structure to place multiple elements inside a frame. Cells are defined by rows a
 | Attribute       | Type          | Description   |
 | --------------- | ------------- | ------------- |
 | innerborder     | percent       | Space between grid border and inner elements |
+| showbackground  | bool          | _true_ if background should be rendered or _false_ if not |
 
 Example:
 ```XML
@@ -85,6 +86,7 @@ Structure to stack free number of elements in one row. Orientation of stack is d
 | Attribute       | Type          | Description   |
 | --------------- | ------------- | ------------- |
 | innerborder     | percent       | Space between stack border and stacked elements |
+| showbackground  | bool          | _true_ if background should be rendered or _false_ if not |
 | relativescaling | string        | _mainaxis_ limits influence of relative scaling only to the main axis of the stack, _bothaxes_ let it impact both dimensions |
 | alignment       | string        | _fill_, _center_, _head_ or _tail_ are available |
 | padding         | percent       | Usage of available space as padding between stacked elements |
