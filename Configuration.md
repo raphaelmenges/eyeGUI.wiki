@@ -16,8 +16,8 @@ Following properties are available:
 | button-threshold-decrease-duration    | float        |
 | button-pressing-duration              | float        |
 | sensor-interaction-penetration-amount | float        |
-| dimming-increase-duration             | float        |
-| dimming-decrease-duration             | float        |
+| dim-increase-duration                 | float        |
+| dim-decrease-duration                 | float        |
 | maximal-adaptive-scale-increase       | float        |
 | adaptive-scale-increase-duration      | float        |
 | adaptive-scale-decrease-duration      | float        |
