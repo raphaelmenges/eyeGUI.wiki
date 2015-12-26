@@ -28,6 +28,7 @@ Following properties are possible to define:
 | icon-color       | Hex RGBA     | Color multiplied with icon graphics     |
 | font-color       | Hex RGBA     | Color used for font rendering           |
 | dim-color        | Hex RGBA     | Color multiplied with if dimming active |
+| mark-color       | Hex RGBA     | Color blended over marked elements      |
 
 ## Usage
 The defined stylesheet can be loaded for a layout by giving the relative path the attribute "stylesheet" of layout xml element as shown in the following and described in [[Layouts|Layouts]]:
