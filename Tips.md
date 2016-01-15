@@ -27,5 +27,16 @@ GLFWwindow* window = glfwCreateWindow(1280, 720, "WindowTitle", NULL, NULL);
 glfwMakeContextCurrent(window);
 glewExperimental = true;
 glewInit();
-
 ```
+
+## Resizing
+When using [GLFW3](http://www.glfw.org/) one can implement its resize callback to make eyeGUI always window filling.
+```C++
+void resizeCallback(GLFWwindow* window, int width, int height)
+{
+	eyegui::resizeGUI(pGUI, width, height);
+}
+//...
+// Somewhere after glfwInit()
+//...
+glfwSetFramebufferSizeCallback(window, resizeCallback);
