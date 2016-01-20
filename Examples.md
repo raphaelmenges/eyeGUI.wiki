@@ -81,7 +81,7 @@ default
 
 fancy:default
 {
-	color = 0xDDDDDDFF
+  color = 0xDDDDDDFF
   background-color = 0x00000000
 }
 
@@ -96,7 +96,7 @@ Those styles can be then used in the layout.
 ```XML
 <?xml version="1.0"?>
 <layout stylesheet="Content/SimpleStylesheet.seyegui">
-	<grid>
+	<grid showbackground="true">
 		<row size="40%">
 			<column size="50%">
 				<circlebutton icon="Content/Plus.svg" style="fancy"></circlebutton>
@@ -122,7 +122,7 @@ A more nested layout, using the previously shown stylesheet.
 ```XML
 <?xml version="1.0"?>
 <layout stylesheet="Content/SimpleStylesheet.seyegui">
-	<grid>
+	<grid showbackground="true">
 		<row size="100%">
 			<column size="30%">
 				<block style="more_fancy" border="10%"></block>
