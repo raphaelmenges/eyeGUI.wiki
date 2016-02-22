@@ -24,8 +24,8 @@ Simple element to display images in the layout.
 
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
-| src           | string        | Relative path to displayed image (png or svg) like "Images/Lena.png" |
-| alignment     | string        | _original_ or _stretched_  |
+| src           | string        | Relative path to displayed image (png, tga, bmp, jpg or svg) like "Images/Lena.png" |
+| alignment     | string        | _original_, _stretched_ or _zoomed_ |
 
 Example:
 ```XML
@@ -37,6 +37,8 @@ Block of solid color. Using background color from chosen style, please take a lo
 | Attribute     | Type          | Description   |
 | ------------- | ------------- | ------------- |
 | consumeinput  | bool          | _true_ if block should consume input or _false_ if not |
+| backgroundsrc | string        | Relative path to displayed image (png, tga, bmp, jpg or svg) like "Images/Lena.png". If empty, no background image is used |
+| backgroundalignment | string        | _original_, _stretched_ or _zoomed_ |
 
 Example:
 ```XML
@@ -53,6 +55,9 @@ Block to display text. Content can be directly defined in an attribute or a key 
 | fontsize          | string        | _medium_, _tall_ and _small_ are available |
 | alignment         | string        | _left_, _right_, _center_ or _justify_ |
 | verticalalignment | string        | _top_, _center_ or _bottom_ |
+| textscale         | percent       | Scale of text |
+| backgroundsrc | string        | Relative path to displayed image (png, tga, bmp, jpg or svg) like "Images/Lena.png". If empty, no background image is used |
+| backgroundalignment | string        | _original_, _stretched_ or _zoomed_ |
 | content           | string        | UTF-8 string as fallback content when key does not help |
 | key               | string        | Key searched in localization file to replace fallback content with its entry |
 
@@ -69,7 +74,8 @@ Structure to place multiple elements inside a frame. Cells are defined by rows a
 | consumeinput    | bool          | _true_ if grid background should consume input or _false_ if not |
 | innerborder     | percent       | Space between grid border and inner elements |
 | showbackground  | bool          | _true_ if background should be rendered or _false_ if not |
-
+| backgroundsrc | string        | Relative path to displayed image (png, tga, bmp, jpg or svg) like "Images/Lena.png". If empty, no background image is used |
+| backgroundalignment | string        | _original_, _stretched_ or _zoomed_ |
 
 Example:
 ```XML
@@ -99,6 +105,8 @@ Structure to stack free number of elements in one row. Orientation of stack is d
 | alignment       | string        | _fill_, _center_, _head_ or _tail_ are available |
 | padding         | percent       | Usage of available space as padding between stacked elements |
 | separator       | percent       | Usage of available space as visible separator between stacked elements |
+| backgroundsrc | string        | Relative path to displayed image (png, tga, bmp, jpg or svg) like "Images/Lena.png". If empty, no background image is used |
+| backgroundalignment | string        | _original_, _stretched_ or _zoomed_ |
 
 Example:
 ```XML
