@@ -25,7 +25,10 @@ int main()
 	eyegui::setWarningCallback(&printCallback);
 
 	// Create GUI
-	eyegui::GUI* pGUI = eyegui::createGUI(1280, 720);
+	eyegui::GUIBuilder guiBuilder;
+	guiBuilder.width = 1280;
+	guiBuilder.height = 720;
+	eyegui::GUI* pGUI = guiBuilder.construct();
 
 	// Add simple layout from harddisk
 	eyegui::Layout* pLayout = eyegui::addLayout(pGUI, "HelloLayout.xeyegui");
