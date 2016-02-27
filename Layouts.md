@@ -1,5 +1,5 @@
 ## Definition
-Layouts are defined in ".xeyegui" files in xml syntax. Minimal example of the content of such a file is given below:
+A GUI can have an arbitrary count of layouts which are rendered or hidden. They are defined in ".xeyegui" files in xml syntax. Minimal example of the content of such a file is given below:
 ```XML
 <?xml version="1.0"?>
 <layout>
