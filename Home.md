@@ -55,11 +55,13 @@ int main()
 		input.gazeX = x;
 		input.gazeY = y;
 
-		// Render GUI
+		// Update GUI
 		eyegui::Input usedInput = eyegui::updateGUI(pGUI, deltaTime, input);
-		eyegui::drawGUI(pGUI);
 
-		// "usedInput" could have been used for stuff behind the GUI or so		
+		// "usedInput" can be piped to content behind the user interface
+
+		// Draw GUI
+		eyegui::drawGUI(pGUI);
 
 		// Swap front and back buffers and poll events
 		glfwSwapBuffers(window);
