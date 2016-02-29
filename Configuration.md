@@ -27,6 +27,7 @@ Following properties are available:
 | gaze-visualization-reject-threshold   | float        |
 | gaze-visualization-min-size           | float        |
 | gaze-visualization-max-size           | float        |
+| keyboard-speed-multiplier             | float        |
 
 ## Usage
 There is an interface function to load a configuration file by relative path.
