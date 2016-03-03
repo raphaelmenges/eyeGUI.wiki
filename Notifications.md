@@ -63,5 +63,5 @@ The interface expects a pointer to the layout, the id of the button and a weak p
 
 ```C++
 auto typingListener = std::shared_ptr<TypingListener>(new TypingListener);
-eyegui::registerButtonListener(pLayout, "keyboard", typingListener);
+eyegui::registerKeyboardListener(pLayout, "keyboard", typingListener);
 ```
