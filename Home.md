@@ -96,7 +96,8 @@ The program should compile if linked correctly and display a circular, window fi
 7. [[Bricks|Bricks]]
 8. [[Frames|Frames]]
 9. [[Localization|Localization]]
-10. [[Tips|Tips]]
-11. [[Examples|Examples]]
+10. [[Keyboard|Keyboard]]
+11. [[Tips|Tips]]
+12. [[Examples|Examples]]
 
 All interface functions are documented in the [[header file|https://github.com/raphaelmenges/eyeGUI/blob/master/include/eyeGUI.h]] itself.
