@@ -43,3 +43,25 @@ The interface expects a pointer to the layout, the id of the button and a weak p
 auto modeListener = std::shared_ptr<ModeListener>(new ModeListener);
 eyegui::registerButtonListener(pLayout, "mode", modeListener);
 ```
+
+## Keyboard listener
+To create a listener, one has to implement the abstract class given in the interface called `KeyboardListener`.
+
+```C++
+class TypingListener : public eyegui::KeyboardListener
+{
+public:
+    void virtual keyPressed(eyegui::Layout* pLayout, std::string id, std::u16string value)
+    {
+        word += value; // example
+    }
+    void virtual keyPressed(eyegui::Layout* pLayout, std::string id, std::string value) {}
+};
+```
+
+The interface expects a pointer to the layout, the id of the button and a weak pointer to an instance of your listener implementation.
+
+```C++
+auto typingListener = std::shared_ptr<TypingListener>(new TypingListener);
+eyegui::registerButtonListener(pLayout, "keyboard", typingListener);
+```
