@@ -172,3 +172,6 @@ Example:
   <circlebutton></circlebutton>
 </dropbutton>
 ```
+
+#### Keyboard
+Since the keyboard is a more complex element, one can found the documentation on an extra page [[Keyboard|Keyboard]]. Although it is an interactive element, it does not support selection and simple interaction, yet.
