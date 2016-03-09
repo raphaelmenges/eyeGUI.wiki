@@ -1,5 +1,5 @@
 ## Definition
-Configuration properties are saved in ".ceyegui" files with a simple syntax as shown in the example below.
+Configuration properties are saved in ".ceyegui" files with a simple syntax as shown in the example below. All times are given in seconds.
 ```
 animation-duration = 0.2
 sensor-penetration-increase-duration = 3.0
